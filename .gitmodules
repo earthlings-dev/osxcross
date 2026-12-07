@@ -2,26 +2,32 @@
 	path = deps/xar
 	url = https://github.com/earthlings-dev/xar.git
 	branch = master
+	shallow = true
 [submodule "deps/apple-libtapi"]
 	path = deps/apple-libtapi
 	url = https://github.com/earthlings-dev/apple-libtapi.git
 	branch = 1600.0.11.8
+	shallow = true
 [submodule "deps/cctools-port"]
 	path = deps/cctools-port
 	url = https://github.com/earthlings-dev/cctools-port.git
-	branch = 1030.6.3-ld64-956.6
+	branch = 1035.1.102-ld64-957.1
+	shallow = true
 [submodule "deps/p7zip"]
 	path = deps/p7zip
 	url = https://github.com/earthlings-dev/p7zip.git
 	branch = master
+	shallow = true
 [submodule "deps/pbzx"]
 	path = deps/pbzx
 	url = https://github.com/earthlings-dev/pbzx.git
 	branch = master
+	shallow = true
 [submodule "deps/darling-dmg"]
 	path = deps/darling-dmg
 	url = https://github.com/earthlings-dev/darling-dmg.git
 	branch = master
+	shallow = true
 [submodule "deps/compiler-rt"]
 	path = deps/compiler-rt
 	url = https://github.com/earthlings-dev/llvm-project.git
