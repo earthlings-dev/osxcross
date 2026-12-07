@@ -352,7 +352,7 @@ function build_latest()
     ## Apple Dispatch/Blocks library ##
     require $CMAKE
 
-    get_sources https://github.com/tpoechtrager/apple-libdispatch.git main
+    get_sources https://github.com/earthlings-dev/apple-libdispatch.git main
 
     if [ $f_res -eq 1 ]; then
       pushd $CURRENT_BUILD_PROJECT_DIR &>/dev/null

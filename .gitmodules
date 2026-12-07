@@ -33,3 +33,8 @@
 	url = https://github.com/earthlings-dev/llvm-project.git
 	branch = release/20.x
 	shallow = true
+[submodule "deps/apple-libdispatch"]
+	path = deps/apple-libdispatch
+	url = https://github.com/earthlings-dev/apple-libdispatch.git
+	branch = main
+	shallow = true
